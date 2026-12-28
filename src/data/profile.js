@@ -1,12 +1,12 @@
 /**
- * Centralized personal profile configuration for Shashi Raghava.
+ * Centralized personal profile configuration for Regadi Shashi Raghava.
  * Edit this file to update bio details, social links, profile photo,
  * resume PDF path, email address, and contact form endpoint.
  */
 
 export const profile = {
-  name: 'Shashi Raghava',
-  shortName: 'SR',
+  name: 'Regadi Shashi Raghava',
+  shortName: 'RSR',
   roleLabel: 'Computer Science Engineering Student',
   headline: 'Computer Science Student | Full Stack Developer | AI/ML Enthusiast',
   heroHeadline: 'Building Intelligent Solutions Through Code.',
@@ -57,7 +57,7 @@ export const profile = {
   // Save your photo to /public/assets/profile.jpg and set:
   // photoUrl: '/assets/profile.jpg'
   photoUrl: '',
-  photoAlt: 'Portrait of Shashi Raghava',
+  photoAlt: 'Portrait of Regadi Shashi Raghava',
 
   // Configurable resume PDF path.
   // Save your PDF to /public/assets/Shashi_Raghava_Resume.pdf and set:

@@ -1,8 +1,8 @@
-# Shashi Raghava — Personal Developer Portfolio
+# Regadi Shashi Raghava — Personal Developer Portfolio
 
 **Live Portfolio:** https://shashiraghava-portfolio.vercel.app/
 
-Personal portfolio website for **Shashi Raghava** — Computer Science & Engineering student at KL University (Class of 2028) focused on software engineering, full-stack development, backend systems, and AI/ML.
+Personal portfolio website for **Regadi Shashi Raghava** — Computer Science & Engineering student at KL University (Class of 2028) focused on software engineering, full-stack development, backend systems, and AI/ML.
 
 ## Tech Stack
 

@@ -35,7 +35,7 @@ export function Navbar({ activeId, theme, onToggleTheme }) {
     <header className={`${styles.header} ${scrolled ? styles.scrolled : ''}`}>
       <div className={styles.inner}>
         <a href="#home" className={styles.wordmark} aria-label={`${profile.name} — Home`}>
-          SHASHI RAGHAVA
+          REGADI SHASHI RAGHAVA
         </a>
 
         <div className={styles.rightCluster}>
