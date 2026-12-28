@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" rx="14" fill="#0B1120"/>
   <rect x="2" y="2" width="60" height="60" rx="12" stroke="#1E293B" stroke-width="2"/>
-  <text x="32" y="42" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.04em" fill="#F8FAFC">SR</text>
+  <text x="32" y="40" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.04em" fill="#F8FAFC">RSR</text>
   <rect x="22" y="49" width="20" height="3" rx="1.5" fill="#3B82F6"/>
 </svg>
