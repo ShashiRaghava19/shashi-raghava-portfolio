@@ -1,0 +1,252 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.32fr);
+  gap: clamp(2rem, 5vw, 3.5rem);
+  align-items: start;
+}
+
+.leftCol {
+  position: sticky;
+  top: calc(var(--nav-height) + 1.5rem);
+}
+
+.eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+  margin-bottom: 0.75rem;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.6vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.academicCard {
+  background: var(--navy-bg);
+  color: var(--navy-secondary);
+  border: 1px solid var(--navy-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.academicHeader {
+  padding: 1.15rem 1.35rem;
+  background: var(--navy-surface);
+  border-bottom: 1px solid var(--navy-border);
+}
+
+.academicBadge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-light);
+  background: var(--gold-soft);
+  padding: 0.18rem 0.5rem;
+  border-radius: var(--radius-xs);
+  margin-bottom: 0.45rem;
+}
+
+.university {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--navy-text);
+}
+
+.academicList {
+  padding: 0.35rem 1.35rem;
+}
+
+.academicRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.8rem;
+  border-bottom: 1px solid var(--navy-border);
+  font-size: 0.88rem;
+}
+
+.academicRow:last-child {
+  border-bottom: none;
+}
+
+.academicRow dt {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--navy-muted);
+  flex-shrink: 0;
+}
+
+.academicRow dd {
+  font-weight: 500;
+  color: var(--navy-text);
+  text-align: right;
+}
+
+.cgpa {
+  font-family: var(--font-mono);
+  font-weight: 700 !important;
+  color: var(--gold-light) !important;
+}
+
+/* Right Narrative Card & Pillars */
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.narrativeCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: clamp(1.35rem, 3vw, 1.85rem);
+  box-shadow: var(--shadow-sm);
+}
+
+.prose {
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+.prose p {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+}
+
+.interestsRow {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.interestsLabel {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-faint);
+  margin-bottom: 0.7rem;
+}
+
+.interestChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.interestChip {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  border: 1px solid var(--border-accent);
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--radius-xs);
+}
+
+.pillarsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.pillarCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 2.5px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.15rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.pillarCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.pillarTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.pillarIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-xs);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.pillarNum {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-faint);
+}
+
+.pillarTitle {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.pillarText {
+  font-size: 0.83rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+@media (max-width: 920px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .leftCol {
+    position: static;
+  }
+}
+
+@media (max-width: 680px) {
+  .pillarsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .academicRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+  }
+
+  .academicRow dd {
+    text-align: left;
+  }
+}
